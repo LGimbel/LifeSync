@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@color/mtg_surface"
+    android:orientation="vertical"
+    android:padding="24dp">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="16dp"
+        android:text="MTG Utilities"
+        android:textColor="@color/mtg_primary"
+        android:textSize="20sp"
+        android:textStyle="bold" />
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btn_flip_coin"
+        android:layout_width="match_parent"
+        android:layout_height="52dp"
+        android:layout_marginBottom="12dp"
+        android:text="Flip Coin"
+        app:backgroundTint="@color/mtg_surface_variant"
+        app:cornerRadius="12dp" />
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btn_roll_dice"
+        android:layout_width="match_parent"
+        android:layout_height="52dp"
+        android:layout_marginBottom="16dp"
+        android:text="Roll D6 / D20"
+        app:backgroundTint="@color/mtg_surface_variant"
+        app:cornerRadius="12dp" />
+
+    <TextView
+        android:id="@+id/tv_utility_result"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="16dp"
+        android:gravity="center"
+        android:text="Tap a utility above"
+        android:textColor="@color/white"
+        android:textSize="18sp"
+        android:textStyle="bold" />
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btn_close_utilities"
+        android:layout_width="match_parent"
+        android:layout_height="52dp"
+        android:text="Close"
+        app:backgroundTint="@color/mtg_primary"
+        app:colorOnPrimary="@color/mtg_on_primary"
+        app:cornerRadius="12dp" />
+
+</LinearLayout>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="mtg_background">#121212</color>
+    <color name="mtg_surface">#1E1E1E</color>
+    <color name="mtg_surface_variant">#3C3C3C</color> <!-- Lighter for high contrast buttons -->
+    <color name="mtg_primary">#F0C040</color> <!-- Brighter gold for superior contrast -->
+    <color name="mtg_on_primary">#121212</color>
+    <color name="player_1">#EF5350</color>
+    <color name="player_2">#42A5F5</color>
+    <color name="player_3">#66BB6A</color>
+    <color name="player_4">#FFA726</color>
+    <color name="player_1_bg">#361E1E</color>
+    <color name="player_2_bg">#1E2C36</color>
+    <color name="player_3_bg">#1E3622</color>
+    <color name="player_4_bg">#362B1E</color>
+</resources>

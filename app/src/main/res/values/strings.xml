@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">LifeSync</string>
+    <string name="title_starting_life">Choose Starting Life</string>
+    <string name="life_20">20 Life (Standard / Modern)</string>
+    <string name="life_40">40 Life (Commander / EDH)</string>
+    <string name="title_player_count">Choose Player Count</string>
+    <string name="players_2">2 Players</string>
+    <string name="players_3">3 Players</string>
+    <string name="players_4">4 Players</string>
+    <string name="reset_game">Reset Game</string>
+    <string name="new_game">New Game Setup</string>
+    <string name="utilities">Utilities (Dice / Coin)</string>
+    <string name="commander_damage_title">Commander Damage</string>
+    <string name="fatal_commander">FATAL COMMANDER DAMAGE (21+)!</string>
+    <string name="defeated">DEFEATED</string>
+</resources>

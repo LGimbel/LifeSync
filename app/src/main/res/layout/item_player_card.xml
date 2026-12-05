@@ -1,0 +1,170 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="0dp"
+    android:layout_weight="1"
+    android:layout_margin="4dp"
+    app:cardBackgroundColor="@color/mtg_surface"
+    app:cardCornerRadius="16dp"
+    app:cardElevation="4dp"
+    app:strokeColor="@color/mtg_primary"
+    app:strokeWidth="1.5dp">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:padding="12dp">
+
+        <!-- Player Name & Status -->
+        <TextView
+            android:id="@+id/tv_player_name"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Player 1"
+            android:textColor="@color/white"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <!-- Commander Damage Summary Button -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btn_commander_damage"
+            style="?attr/materialButtonOutlinedStyle"
+            android:layout_width="wrap_content"
+            android:layout_height="36dp"
+            android:insetTop="0dp"
+            android:insetBottom="0dp"
+            android:paddingHorizontal="8dp"
+            android:text="Cmdr Dmg: 0"
+            android:textColor="@color/mtg_primary"
+            android:textSize="12sp"
+            android:textStyle="bold"
+            app:cornerRadius="8dp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:strokeColor="@color/mtg_primary"
+            app:strokeWidth="1.5dp" />
+
+        <!-- Minus 5 Button -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btn_minus_5"
+            android:layout_width="56dp"
+            android:layout_height="0dp"
+            android:text="-5"
+            android:textColor="@color/white"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            app:backgroundTint="@color/mtg_surface_variant"
+            app:cornerRadius="12dp"
+            app:strokeColor="@color/mtg_primary"
+            app:strokeWidth="1dp"
+            app:layout_constraintBottom_toBottomOf="@+id/tv_life"
+            app:layout_constraintDimensionRatio="1:1"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="@+id/tv_life" />
+
+        <!-- Minus 1 Button -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btn_minus_1"
+            android:layout_width="56dp"
+            android:layout_height="0dp"
+            android:layout_marginStart="8dp"
+            android:text="-1"
+            android:textColor="@color/white"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            app:backgroundTint="@color/mtg_surface_variant"
+            app:cornerRadius="12dp"
+            app:strokeColor="@color/mtg_primary"
+            app:strokeWidth="1dp"
+            app:layout_constraintBottom_toBottomOf="@+id/tv_life"
+            app:layout_constraintDimensionRatio="1:1"
+            app:layout_constraintStart_toEndOf="@id/btn_minus_5"
+            app:layout_constraintTop_toTopOf="@+id/tv_life" />
+
+        <!-- Life Total -->
+        <TextView
+            android:id="@+id/tv_life"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="40"
+            android:textColor="@color/white"
+            android:textSize="56sp"
+            android:textStyle="bold"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toStartOf="@id/btn_plus_1"
+            app:layout_constraintStart_toEndOf="@id/btn_minus_1"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <!-- Plus 1 Button -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btn_plus_1"
+            android:layout_width="56dp"
+            android:layout_height="0dp"
+            android:layout_marginEnd="8dp"
+            android:text="+1"
+            android:textColor="@color/white"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            app:backgroundTint="@color/mtg_surface_variant"
+            app:cornerRadius="12dp"
+            app:strokeColor="@color/mtg_primary"
+            app:strokeWidth="1dp"
+            app:layout_constraintBottom_toBottomOf="@+id/tv_life"
+            app:layout_constraintDimensionRatio="1:1"
+            app:layout_constraintEnd_toStartOf="@id/btn_plus_5"
+            app:layout_constraintTop_toTopOf="@+id/tv_life" />
+
+        <!-- Plus 5 Button -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btn_plus_5"
+            android:layout_width="56dp"
+            android:layout_height="0dp"
+            android:text="+5"
+            android:textColor="@color/white"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            app:backgroundTint="@color/mtg_surface_variant"
+            app:cornerRadius="12dp"
+            app:strokeColor="@color/mtg_primary"
+            app:strokeWidth="1dp"
+            app:layout_constraintBottom_toBottomOf="@+id/tv_life"
+            app:layout_constraintDimensionRatio="1:1"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="@+id/tv_life" />
+
+        <!-- Status / Defeated Warning -->
+        <TextView
+            android:id="@+id/tv_status"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text=""
+            android:textColor="#FF5252"
+            android:textSize="12sp"
+            android:textStyle="bold"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintStart_toStartOf="parent" />
+
+        <!-- Concede Button -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btn_concede"
+            style="?attr/materialButtonOutlinedStyle"
+            android:layout_width="wrap_content"
+            android:layout_height="32dp"
+            android:insetTop="0dp"
+            android:insetBottom="0dp"
+            android:paddingHorizontal="8dp"
+            android:text="Concede"
+            android:textColor="@color/white"
+            android:textSize="11sp"
+            android:textStyle="bold"
+            app:cornerRadius="8dp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:strokeColor="@color/mtg_primary"
+            app:strokeWidth="1dp" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</androidx.cardview.widget.CardView>
